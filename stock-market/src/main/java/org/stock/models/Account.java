@@ -3,7 +3,6 @@ package org.stock.models;
 import java.util.Map;
 import java.util.Set;
 import java.util.concurrent.ConcurrentHashMap;
-import java.util.concurrent.atomic.AtomicBoolean;
 
 public class Account {
     private volatile Double balance;
