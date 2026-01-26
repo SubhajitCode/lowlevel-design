@@ -1,5 +1,8 @@
 package org.lru;
 
+import lombok.Data;
+
+@Data
 public class Node<T> {
     T val;
     Node<T> prev;
