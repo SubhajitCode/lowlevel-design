@@ -1,4 +1,4 @@
-package org.lru;
+package org.lru.strategy;
 
 /**
  * Strategy Pattern - Defines the eviction policy algorithm.

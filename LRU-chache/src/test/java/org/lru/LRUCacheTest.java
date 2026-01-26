@@ -2,6 +2,9 @@ package org.lru;
 
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
+import org.lru.core.LRUCache;
+import org.lru.strategy.LRUEvictionStrategy;
+import org.lru.listener.EvictionListener;
 
 import static org.junit.jupiter.api.Assertions.*;
 

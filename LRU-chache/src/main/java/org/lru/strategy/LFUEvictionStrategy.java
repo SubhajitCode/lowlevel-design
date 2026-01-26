@@ -1,7 +1,8 @@
-package org.lru;
+package org.lru.strategy;
 
 import java.util.HashMap;
 import java.util.Map;
+import org.lru.util.Node;
 
 /**
  * Strategy Pattern - LFU (Least Frequently Used) eviction strategy.

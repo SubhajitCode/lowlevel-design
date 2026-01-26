@@ -1,4 +1,4 @@
-package org.lru;
+package org.lru.core;
 
 /**
  * Cache Interface - Base abstraction for all cache implementations.

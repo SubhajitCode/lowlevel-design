@@ -1,4 +1,4 @@
-package org.lru;
+package org.lru.strategy;
 
 import java.util.LinkedList;
 import java.util.Queue;

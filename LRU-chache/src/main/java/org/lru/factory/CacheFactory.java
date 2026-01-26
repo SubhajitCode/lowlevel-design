@@ -1,6 +1,15 @@
-package org.lru;
+package org.lru.factory;
 
 import java.util.concurrent.TimeUnit;
+import org.lru.core.Cache;
+import org.lru.core.LRUCache;
+import org.lru.strategy.LRUEvictionStrategy;
+import org.lru.strategy.LFUEvictionStrategy;
+import org.lru.strategy.FIFOEvictionStrategy;
+import org.lru.strategy.EvictionStrategy;
+import org.lru.decorator.LoggingCacheDecorator;
+import org.lru.decorator.MetricsCacheDecorator;
+import org.lru.decorator.TTLCacheDecorator;
 
 /**
  * Factory Pattern - Creates different types of caches with various configurations.

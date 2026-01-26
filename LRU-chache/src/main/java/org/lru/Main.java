@@ -3,6 +3,16 @@ package org.lru;
 import java.util.concurrent.ExecutorService;
 import java.util.concurrent.Executors;
 import java.util.concurrent.TimeUnit;
+import org.lru.core.Cache;
+import org.lru.core.LRUCache;
+import org.lru.factory.CacheFactory;
+import org.lru.decorator.LoggingCacheDecorator;
+import org.lru.decorator.MetricsCacheDecorator;
+import org.lru.decorator.TTLCacheDecorator;
+import org.lru.listener.EvictionListener;
+import org.lru.strategy.LRUEvictionStrategy;
+import org.lru.strategy.LFUEvictionStrategy;
+import org.lru.strategy.FIFOEvictionStrategy;
 
 /**
  * Demonstrates all implemented design patterns.
@@ -53,7 +63,7 @@ public class Main {
         System.out.println("--- 2. Strategy Pattern (Different Eviction Policies) ---");
 
         // LRU Strategy
-        Cache<String, String> lruCache = LRUCache.<String, String>builder()
+        Cache<String, String> lruCache = LRUCache.<String,String>builder()
                 .capacity(2)
                 .evictionStrategy(new LRUEvictionStrategy<>())
                 .build();

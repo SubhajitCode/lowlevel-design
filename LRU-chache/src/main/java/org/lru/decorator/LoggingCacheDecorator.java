@@ -1,6 +1,7 @@
-package org.lru;
+package org.lru.decorator;
 
 import java.util.logging.Logger;
+import org.lru.core.Cache;
 
 /**
  * Decorator Pattern - Adds logging functionality to any Cache.

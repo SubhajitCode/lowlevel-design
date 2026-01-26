@@ -1,6 +1,7 @@
-package org.lru;
+package org.lru.decorator;
 
 import java.util.concurrent.atomic.AtomicLong;
+import org.lru.core.Cache;
 
 /**
  * Decorator Pattern - Adds metrics/statistics tracking to any Cache.

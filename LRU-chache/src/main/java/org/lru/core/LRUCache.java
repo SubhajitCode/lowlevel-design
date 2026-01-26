@@ -1,9 +1,12 @@
-package org.lru;
+package org.lru.core;
 
 import java.util.ArrayList;
 import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
+import org.lru.strategy.EvictionStrategy;
+import org.lru.strategy.LRUEvictionStrategy;
+import org.lru.listener.EvictionListener;
 
 /**
  * LRU Cache implementation with multiple design patterns:

@@ -1,4 +1,6 @@
-package org.lru;
+package org.lru.decorator;
+
+import org.lru.core.Cache;
 
 /**
  * Decorator Pattern - Abstract base decorator for Cache.

@@ -1,4 +1,4 @@
-package org.lru;
+package org.lru.listener;
 
 /**
  * Observer Pattern - Listener interface for cache eviction events.

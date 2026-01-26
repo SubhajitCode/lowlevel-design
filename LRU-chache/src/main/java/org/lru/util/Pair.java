@@ -1,4 +1,4 @@
-package org.lru;
+package org.lru.util;
 
 public class Pair<K,V> {
     K key;

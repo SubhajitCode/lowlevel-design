@@ -1,7 +1,9 @@
-package org.lru;
+package org.lru.strategy;
 
 import java.util.HashMap;
 import java.util.Map;
+import org.lru.util.Node;
+import org.lru.util.DoublyLinkedList;
 
 /**
  * Strategy Pattern - LRU (Least Recently Used) eviction strategy.
